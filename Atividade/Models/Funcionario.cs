@@ -4,6 +4,8 @@ using System.Linq;
 using System.Threading.Tasks;
 using Aula02Rh.Models.Enuns;
 
+//um comentario qualquer pra deixar no git
+
 namespace Aula02Rh.Models
 {
     public class Funcionario
