@@ -14,11 +14,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "D:\\VictorPicciutti2DS\\DS-I(Desenvolvimento de sistema)\\Aula02Rh\\Aula02Rh.csproj",
+      "projectUniqueName": "D:\\VictorPicciutti2DS\\DS-I(Desenvolvimento de sistema)\\Aula03\\Aula02Rh\\atividade\\Aula02Rh.csproj",
       "projectName": "Aula02Rh",
-      "projectPath": "D:\\VictorPicciutti2DS\\DS-I(Desenvolvimento de sistema)\\Aula02Rh\\Aula02Rh.csproj",
+      "projectPath": "D:\\VictorPicciutti2DS\\DS-I(Desenvolvimento de sistema)\\Aula03\\Aula02Rh\\atividade\\Aula02Rh.csproj",
       "packagesPath": "D:\\NugetPackages",
-      "outputPath": "D:\\VictorPicciutti2DS\\DS-I(Desenvolvimento de sistema)\\Aula02Rh\\obj\\",
+      "outputPath": "D:\\VictorPicciutti2DS\\DS-I(Desenvolvimento de sistema)\\Aula03\\Aula02Rh\\atividade\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

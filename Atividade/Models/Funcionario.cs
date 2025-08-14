@@ -33,5 +33,17 @@ namespace Aula02Rh.Models
             decimal desconto = this.Salario * percentual/100;
             return desconto;
         }
+
+        private int ContarCaracteres(string dado)
+        {
+            return dado.Length;
+        }
+        public bool ValidarCpf()
+        {
+            if(ContarCaracteres(Cpf) == 11)
+                return true;
+            else
+                return false;
+        }
     }
 }
